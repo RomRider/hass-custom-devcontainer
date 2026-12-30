@@ -1,7 +1,7 @@
 ARG PYTHON_VERSION=3.14
 FROM mcr.microsoft.com/devcontainers/python:${PYTHON_VERSION}
 
-ARG NODE_VERSION=24
+ARG NODE_VERSION=26
 
 SHELL ["/bin/bash", "-o", "pipefail", "-c"]
 
